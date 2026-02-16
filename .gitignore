@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+media/*.png
+media/*.xlsx
+!media/.gitkeep
+.venv/
+venv/
